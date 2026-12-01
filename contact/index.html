@@ -542,6 +542,7 @@ footer{background:var(--night);border-top:1px solid var(--grid);padding:56px max
 .area-faq details p{margin-top:12px;font-size:15px;font-weight:300;color:var(--mid);line-height:1.75;max-width:75ch}
 .area-chips{display:flex;flex-wrap:wrap;gap:10px}
 .area-chips a{border:1px solid var(--border);padding:10px 16px;font-family:'Oswald',sans-serif;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);transition:color .15s,border-color .15s,background .15s}
+.area-chips span{border:1px solid var(--border);padding:10px 16px;font-family:'Oswald',sans-serif;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mid)}
 .area-chips a:hover{color:#fff;border-color:var(--blue);background:var(--blue-dim)}
 .areas-home{background:var(--panel);border-bottom:1px solid var(--grid);padding:56px max(52px,env(safe-area-inset-left,0px))}
 .areas-home .sec-sub{margin-bottom:24px}
@@ -584,9 +585,6 @@ footer{background:var(--night);border-top:1px solid var(--grid);padding:56px max
         <a href="/why-rogue/" onclick="show('whyrogue');closeAll();return false">Why Rogue?</a>
         <a href="/recent-work/" onclick="show('work');closeAll();return false">Recent Work</a>
         <a href="/safety/" onclick="show('safety');closeAll();return false">Safety</a>
-        <div class="dd-div"></div>
-        <span class="dd-lbl">Locations</span>
-        <a href="/service-areas/">Service Areas</a>
       </div>
     </li>
     <li class="ni"><a onclick="closeAll();show('home');setTimeout(()=>document.getElementById('who-we-serve').scrollIntoView({behavior:'smooth'}),50)">Who We Serve</a></li>
@@ -615,7 +613,6 @@ topH();window.addEventListener('resize',topH);window.addEventListener('load',top
   <a href="/recent-work/" onclick="show('work');return false">Recent Work</a>
   <a href="/safety/" onclick="show('safety');return false">Safety</a>
   <a href="/#who-we-serve" onclick="goServe();return false">Who We Serve</a>
-  <a href="/service-areas/">Service Areas</a>
   <div class="mob-cta">
     <a class="mob-phone" href="tel:2812007623">Call 281-200-7623</a>
     <button class="btn btn-primary" onclick="show('contact')">Request More Info</button>
