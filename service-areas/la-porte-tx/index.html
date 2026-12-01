@@ -512,8 +512,12 @@ footer{background:var(--night);border-top:1px solid var(--grid);padding:56px max
   .s-comm .c-num,.s-bluebeam .c-num,.s-rely .c-num{right:max(20px,env(safe-area-inset-right,0px));left:auto}
 }
 /* service-area pages */
-.area-hero{min-height:clamp(440px,64vh,680px)}
-.area-hero .ph-hed{font-size:clamp(40px,6.4vw,80px)}
+.comm-hero.area-hero{min-height:0;padding-top:44px;padding-bottom:40px;align-items:flex-start}
+.area-hero .hero-photo{opacity:.22}
+.area-hero .ph-eye{margin-bottom:12px}
+.area-hero .ph-hed{font-size:clamp(28px,3.6vw,44px);line-height:1.1;margin-bottom:14px;text-shadow:none}
+.area-hero .ph-body{font-size:16px;margin-bottom:22px}
+.area-hero .ph-btns .btn{padding:11px 22px}
 .area-crumb{font-size:12px;letter-spacing:.08em;color:var(--lo);margin-bottom:16px}
 .area-crumb a{color:var(--mid)}.area-crumb a:hover{color:var(--blue)}.area-crumb .sep{opacity:.5;margin:0 6px}
 .area-sec{padding:64px max(52px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--grid)}
@@ -629,7 +633,7 @@ topH();window.addEventListener('resize',topH);window.addEventListener('load',top
   <div style="position:relative;z-index:2;max-width:720px">
     <nav class="area-crumb" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">/</span> <a href="/service-areas/">Service Areas</a> <span class="sep">/</span> <span aria-current="page">La Porte</span></nav>
     <div class="ph-eye">La Porte, TX · Harris County</div>
-    <h1 class="ph-hed">La Porte<br><em>E&amp;I</em><br>Contractor</h1>
+    <h1 class="ph-hed">E&amp;I Contractor in La Porte, TX</h1>
     <p class="ph-body">E&amp;I installation, commissioning and field engineering for chemical plants in La Porte and the Bayport Industrial District, about 25 miles southeast of Houston.</p>
     <div class="ph-btns">
       <a class="btn btn-primary" href="/contact/">Request More Info</a>
