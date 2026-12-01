@@ -512,8 +512,12 @@ footer{background:var(--night);border-top:1px solid var(--grid);padding:56px max
   .s-comm .c-num,.s-bluebeam .c-num,.s-rely .c-num{right:max(20px,env(safe-area-inset-right,0px));left:auto}
 }
 /* service-area pages */
-.area-hero{min-height:clamp(440px,64vh,680px)}
-.area-hero .ph-hed{font-size:clamp(40px,6.4vw,80px)}
+.comm-hero.area-hero{min-height:0;padding-top:44px;padding-bottom:40px;align-items:flex-start}
+.area-hero .hero-photo{opacity:.22}
+.area-hero .ph-eye{margin-bottom:12px}
+.area-hero .ph-hed{font-size:clamp(28px,3.6vw,44px);line-height:1.1;margin-bottom:14px;text-shadow:none}
+.area-hero .ph-body{font-size:16px;margin-bottom:22px}
+.area-hero .ph-btns .btn{padding:11px 22px}
 .area-crumb{font-size:12px;letter-spacing:.08em;color:var(--lo);margin-bottom:16px}
 .area-crumb a{color:var(--mid)}.area-crumb a:hover{color:var(--blue)}.area-crumb .sep{opacity:.5;margin:0 6px}
 .area-sec{padding:64px max(52px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--grid)}
