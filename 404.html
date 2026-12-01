@@ -388,6 +388,7 @@ footer{background:var(--night);border-top:1px solid var(--grid);padding:56px max
 .testi-sec{padding:72px max(52px,env(safe-area-inset-left,0px));background:var(--night)}
 .g-rating{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:0 auto 44px;font-size:16px;color:var(--mid);text-align:center}
 .g-rating strong{color:#fff;font-size:18px}.g-rating u{color:var(--blue);text-underline-offset:3px}.g-stars{color:#F5B942;letter-spacing:2px;font-size:18px}
+.testi-stars{font-size:16px;letter-spacing:2px;position:relative;z-index:1;margin-bottom:-6px}.g-stars-off{color:var(--lo);opacity:.5}
 .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1100px;margin:0 auto}
 .testi-card{background:var(--panel);border:1px solid var(--border);padding:32px 28px;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:20px}
 .testi-card::before{content:'"';font-family:'Oswald',sans-serif;font-size:120px;line-height:1;color:var(--blue);opacity:.08;position:absolute;top:-8px;left:12px;pointer-events:none}
@@ -956,24 +957,27 @@ topH();window.addEventListener('resize',topH);window.addEventListener('load',top
   <a class="g-rating" href="https://maps.app.goo.gl/9z7jq15aUJ98ScWR7" target="_blank" rel="noopener"><span class="g-stars" aria-hidden="true">★★★★★</span><strong>4.9</strong> on Google &middot; <u>Read our reviews</u></a>
   <div class="testi-grid">
     <div class="testi-card">
-      <p class="testi-quote">"They showed up knowing the system — not learning it on our dime. Loop checks were buttoned up, documentation was complete, and we had zero punch items at turnover. That's not common."</p>
+      <div class="testi-stars" role="img" aria-label="5 out of 5 stars"><span class="g-stars">★★★★★</span><span class="g-stars-off"></span></div>
+      <p class="testi-quote">&ldquo;Having worked alongside the owner firsthand in the industrial electrical field, I can confidently speak to his knowledge, professionalism, and quality of workmanship. &hellip; His attention to detail, commitment to safety, and ability to tackle challenging electrical projects are second to none. &hellip; I would highly recommend his company to anyone looking for a knowledgeable, dependable, and professional industrial electrical contractor.&rdquo;</p>
       <div class="testi-attr">
         <div class="testi-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-        <div><div class="testi-name">Project Manager</div><div class="testi-co">Midstream Pipeline Operator</div></div>
+        <div><div class="testi-name">Danny Anderson</div><div class="testi-co">Google review</div></div>
       </div>
     </div>
     <div class="testi-card">
-      <p class="testi-quote">"We brought Rogue in mid-project when our commissioning team fell short. They ramped up fast, integrated with our completions system, and got us to MC on schedule. I'd use them again without question."</p>
+      <div class="testi-stars" role="img" aria-label="4 out of 5 stars"><span class="g-stars">★★★★</span><span class="g-stars-off">★</span></div>
+      <p class="testi-quote">&ldquo;Great group of folks, I&rsquo;ve been in this business for 37 years. I know a great company when I see one. You would [be] lucky to have Rogue as your go-to I&amp;E group. Safety, trustworthy, dependable is [their] end game. Another job well done!&rdquo;</p>
       <div class="testi-attr">
         <div class="testi-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-        <div><div class="testi-name">Commissioning Superintendent</div><div class="testi-co">EPC Contractor</div></div>
+        <div><div class="testi-name">Rene Zepeda</div><div class="testi-co">Google review</div></div>
       </div>
     </div>
     <div class="testi-card">
-      <p class="testi-quote">"The design review they ran caught three instrument index errors and a P&ID discrepancy that would have cost us real time in the field. Worth every dollar — and then some — before we ever broke ground."</p>
+      <div class="testi-stars" role="img" aria-label="5 out of 5 stars"><span class="g-stars">★★★★★</span><span class="g-stars-off"></span></div>
+      <p class="testi-quote">&ldquo;Superior technical expertise and execution.&rdquo;</p>
       <div class="testi-attr">
         <div class="testi-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-        <div><div class="testi-name">Construction Manager</div><div class="testi-co">Pipeline Transmission</div></div>
+        <div><div class="testi-name">Ben Ball</div><div class="testi-co">Google review</div></div>
       </div>
     </div>
   </div>
