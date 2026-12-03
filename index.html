@@ -587,6 +587,27 @@ footer{background:var(--night);border-top:1px solid var(--grid);padding:56px max
 .work-card-photo{transition:transform .5s cubic-bezier(.22,.61,.36,1)}
 .work-card:hover .work-card-photo{transform:scale(1.04)}
 @media(hover:none){.svc-tile:hover,.svc-card:hover,.why-card:hover,.work-card:hover,.wt-card:hover,.ind-card:hover,.diff-card:hover,.testi-card:hover,.region-card:hover,.wr-ins-card:hover{transform:none}.work-card:hover .work-card-photo{transform:none}}
+/* ── READABILITY + LAYOUT (items 7–8) ── */
+.wt-card.wt-photo{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.wt-img{aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--border)}
+.wt-img img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85) brightness(.9);transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.wt-card:hover .wt-img img{transform:scale(1.04)}
+.wt-body{padding:22px 24px 24px}
+@media(hover:none){.wt-card:hover .wt-img img{transform:none}}
+.scope-item-text{flex:1;min-width:0}
+.footer-brand-p{max-width:38ch}
+.svc-tile p,.diff-card p,.wr-ins-card p,.safety-sec li,.inst-type li,.form-sub{font-size:15px}
+.ind-desc,.scope-item-text p,.svc-card li,.wr-feature li,.sidebar-text p,.work-card p,.wt-card p,.r-desc,.scope-detail li{font-size:14.5px}
+.phase-desc{font-size:13.5px}
+.ind-desc,.scope-item-text p,.diff-card p,.wr-ins-card p,.work-card p,.wt-card p,.form-sub,.sidebar-text p,.phase-desc,.footer-brand-p{font-weight:400}
+.footer-col a,.footer-areas,.footer-brand-p{font-size:14px}
+.footer-hrs,.work-card-loc,.form-note{font-size:13px}
+.util-bar{font-size:13px}.testi-co,.tdlr{font-size:12px}.footer-bottom{font-size:12.5px}
+.wt-tag,.work-card-tag,.svc-tile-n{font-size:11px}
+@media(max-width:640px){
+.svc-grid-sec,.ind-sec,.cta-strip,footer,.phases-sec,.service-sec,.why-sec,.scope-sec,.coverage-sec,.testi-sec,.wr-sec,.wr-ins-sec,.safety-intro,.swa-block,.contact-hero,.work-teaser-sec,.work-grid,.area-sec{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.svc-tile,.svc-card{padding-left:22px;padding-right:22px}
+}
 </style>
 
 <!-- UTIL BAR -->
@@ -1014,25 +1035,37 @@ topH();window.addEventListener('resize',topH);window.addEventListener('load',top
   <h2 class="sec-hed">Projects in the Field</h2>
   <p class="sec-sub" style="margin-bottom:36px">A sample of recent project types — compression, pipeline, measurement, and processing facilities across Texas and the Permian Basin.</p>
   <div class="work-teaser-grid">
-    <div class="wt-card">
+    <div class="wt-card wt-photo">
+      <div class="wt-img"><img src="/field-compressor-units-card.webp" alt="Compressor units at a natural gas compressor station" width="640" height="360" loading="lazy" decoding="async"></div>
+      <div class="wt-body">
       <div class="wt-tag">Commissioning</div>
       <h4>Multi-Unit Compressor Station</h4>
       <p>Permian Basin, TX &mdash; Full E&amp;I loop checks and ESD functional testing for a 3-unit Cat compression facility. Completions package in Hexagon Smart Completions.</p>
+      </div>
     </div>
-    <div class="wt-card">
+    <div class="wt-card wt-photo">
+      <div class="wt-img"><img src="/field-compressor-interior-card.webp" alt="Piping and instrumentation inside a gas facility" width="640" height="360" loading="lazy" decoding="async"></div>
+      <div class="wt-body">
       <div class="wt-tag">Measurement</div>
       <h4>Gas Metering &amp; Custody Transfer Facility</h4>
       <p>Gulf Coast, TX &mdash; Flow computer configuration, GC commissioning, and SCADA communications. Custody transfer documentation handed over at first-pass acceptance.</p>
+      </div>
     </div>
-    <div class="wt-card">
+    <div class="wt-card wt-photo">
+      <div class="wt-img"><img src="/field-drawings-card.webp" alt="E&amp;I drawings marked up for design review" width="640" height="360" loading="lazy" decoding="async"></div>
+      <div class="wt-body">
       <div class="wt-tag">Design Review</div>
       <h4>Gas Processing Plant P&amp;ID Review</h4>
       <p>Delaware Basin, NM &mdash; Pre-construction P&amp;ID and loop drawing audit. Formal comment register issued before first steel was set. 40+ engineering comments resolved before mobilization.</p>
+      </div>
     </div>
-    <div class="wt-card">
+    <div class="wt-card wt-photo">
+      <div class="wt-img"><img src="/field-compressor-station-card.webp" alt="Compressor station building and exhaust stacks" width="640" height="360" loading="lazy" decoding="async"></div>
+      <div class="wt-body">
       <div class="wt-tag">Reliability</div>
       <h4>4-Station Annual PM Program</h4>
       <p>Gulf Coast, TX &mdash; Annual instrument calibration, ESD annual functional testing, and CMMS documentation for four compressor stations under a standing MSA.</p>
+      </div>
     </div>
   </div>
   <div style="text-align:center;margin-top:32px">
