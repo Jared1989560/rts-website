@@ -586,6 +586,27 @@ footer{background:var(--night);border-top:1px solid var(--grid);padding:56px max
 .work-card-photo{transition:transform .5s cubic-bezier(.22,.61,.36,1)}
 .work-card:hover .work-card-photo{transform:scale(1.04)}
 @media(hover:none){.svc-tile:hover,.svc-card:hover,.why-card:hover,.work-card:hover,.wt-card:hover,.ind-card:hover,.diff-card:hover,.testi-card:hover,.region-card:hover,.wr-ins-card:hover{transform:none}.work-card:hover .work-card-photo{transform:none}}
+/* ── READABILITY + LAYOUT (items 7–8) ── */
+.wt-card.wt-photo{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.wt-img{aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--border)}
+.wt-img img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85) brightness(.9);transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.wt-card:hover .wt-img img{transform:scale(1.04)}
+.wt-body{padding:22px 24px 24px}
+@media(hover:none){.wt-card:hover .wt-img img{transform:none}}
+.scope-item-text{flex:1;min-width:0}
+.footer-brand-p{max-width:38ch}
+.svc-tile p,.diff-card p,.wr-ins-card p,.safety-sec li,.inst-type li,.form-sub{font-size:15px}
+.ind-desc,.scope-item-text p,.svc-card li,.wr-feature li,.sidebar-text p,.work-card p,.wt-card p,.r-desc,.scope-detail li{font-size:14.5px}
+.phase-desc{font-size:13.5px}
+.ind-desc,.scope-item-text p,.diff-card p,.wr-ins-card p,.work-card p,.wt-card p,.form-sub,.sidebar-text p,.phase-desc,.footer-brand-p{font-weight:400}
+.footer-col a,.footer-areas,.footer-brand-p{font-size:14px}
+.footer-hrs,.work-card-loc,.form-note{font-size:13px}
+.util-bar{font-size:13px}.testi-co,.tdlr{font-size:12px}.footer-bottom{font-size:12.5px}
+.wt-tag,.work-card-tag,.svc-tile-n{font-size:11px}
+@media(max-width:640px){
+.svc-grid-sec,.ind-sec,.cta-strip,footer,.phases-sec,.service-sec,.why-sec,.scope-sec,.coverage-sec,.testi-sec,.wr-sec,.wr-ins-sec,.safety-intro,.swa-block,.contact-hero,.work-teaser-sec,.work-grid,.area-sec{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.svc-tile,.svc-card{padding-left:22px;padding-right:22px}
+}
 </style>
 
 <!-- UTIL BAR -->
