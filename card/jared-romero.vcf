@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Romero;Jared;;;
+FN:Jared Romero
+ORG:Rogue Technical Services LLC
+TITLE:President
+TEL;TYPE=WORK,VOICE:+12812007623
+EMAIL;TYPE=WORK:jared@rts-hq.com
+URL:https://rts-hq.com
+ADR;TYPE=WORK:;;;Houston;TX;;USA
+NOTE:TECL# 41990 - Reliability Starts With Rogue.
+END:VCARD
